@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hardik Goel | Quant &amp; Risk Analytics</title>
-<meta name="description" content="Hardik Goel, MBA (Business Analytics) at IIFT Delhi. Backtesting, market risk and analytics projects.">
+<meta name="description" content="Hardik Goel, MBA (Business Analytics) at IIFT Delhi. Equity valuation, backtesting, market risk and analytics projects.">
 <link rel="preload" href="assets/fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Newsreader;src:url(assets/fonts/newsreader-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -78,6 +78,10 @@ section{padding:110px 0 0}
 .project.one .viz{background:linear-gradient(160deg,var(--navy2),var(--navy));color:#C9D1DF}
 .project.two .viz{background:var(--teal-soft)}
 .kind{display:inline-block;font-size:13.5px;font-weight:500;color:var(--teal);background:var(--teal-soft);padding:4px 12px;border-radius:999px}
+.project.three .viz{background:#F4EBD6}
+.project.three .kind{color:var(--navy2);background:#E4E9F2}
+.project.three .cap{color:#5A5138}
+.project.three .cap b{color:var(--ink)}
 .project.two .kind{color:#7A5A1C;background:#F4EBD6}
 .project h3{font:500 32px/1.15 Newsreader,Georgia,serif;color:var(--ink);margin-top:16px;letter-spacing:-.01em}
 .project .txt > p{margin-top:16px}
@@ -166,7 +170,7 @@ section{padding:110px 0 0}
       <div>
         <p class="hello">Hello, I'm</p>
         <h1>Hardik Goel</h1>
-        <p class="lede">An MBA in Business Analytics at IIFT Delhi, working at the meeting point of finance, risk and data. I build backtests, risk models and dashboards, and I report what the data shows, including when the answer is no.</p>
+        <p class="lede">An MBA in Business Analytics at IIFT Delhi, working at the meeting point of finance, risk and data. I build valuations, backtests, risk models and dashboards, and I report what the data shows, including when the answer is no.</p>
         <div class="actions">
           <a class="btn gold" href="assets/Hardik_Goel_Resume.pdf"><svg viewBox="0 0 24 24"><path d="M12 16 6 10h4V3h4v7h4zM4 19h16v2H4z"/></svg>Download resume</a>
           <a class="btn line" href="https://www.linkedin.com/in/hardik-goel-b90a2a121/"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56z"/></svg>LinkedIn</a>
@@ -183,7 +187,7 @@ section{padding:110px 0 0}
     <div class="cred"><b>99.28</b><span>percentile, CAT Quants</span></div>
     <div class="cred"><b>IIFT Delhi</b><span>MBA, Business Analytics, 2027</span></div>
     <div class="cred"><b>DTU</b><span>B.Tech, Mechanical, 88.30%</span></div>
-    <div class="cred"><b>Aditya Birla</b><span>Analytics intern, 2026</span></div>
+    <div class="cred"><b>Aditya Birla</b><span>AI product intern, 2026</span></div>
   </div>
 </div>
 
@@ -221,6 +225,33 @@ section{padding:110px 0 0}
     </div>
   </article>
 
+  <article class="project three">
+    <div class="txt">
+      <span class="kind">Academic project, 2026</span>
+      <h3>Equity valuation: DCF and reverse DCF of Britannia Industries</h3>
+      <p>A ten-year free cash flow model in Excel, built from six years of company filings and valued on 28 December 2026. It puts one share at ₹1,988 against a market price of ₹4,640, so the useful question became what that price already assumes.</p>
+      <ul>
+        <li>The price needs 19.5% revenue growth every year for nine years. Britannia grew 7.8% a year over FY21-26.</li>
+        <li>Even the bull case, ₹2,634, falls short. A lower discount rate of 9.8% gives ₹2,799.</li>
+        <li>The weak spots are stated: terminal value is 60% of enterprise value, and beta has an R-squared of about 0.11.</li>
+      </ul>
+      <a class="more" href="https://github.com/hardikgoel7/britannia-dcf-valuation"><svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>Excel model and memo</a>
+    </div>
+    <div class="viz">
+      <svg viewBox="0 0 470 200" role="img" aria-labelledby="dcfT">
+        <title id="dcfT">Value per share: bear 1,557, base 1,988 and bull 2,634 rupees, against a market price of 4,640.</title>
+        <g font-size="14" fill="#5A5138"><text x="0" y="62">Bear</text><text x="0" y="112">Base</text><text x="0" y="162">Bull</text></g>
+        <rect x="52" y="46" width="129" height="24" rx="4" fill="#A9B1C1"/>
+        <rect x="52" y="96" width="165" height="24" rx="4" fill="#C9A45C"/>
+        <rect x="52" y="146" width="219" height="24" rx="4" fill="#A9B1C1"/>
+        <g font-size="15" font-weight="600" fill="#1B2A44"><text x="189" y="63">₹1,557</text><text x="225" y="113">₹1,988</text><text x="279" y="163">₹2,634</text></g>
+        <line x1="437" y1="28" x2="437" y2="186" stroke="#1B2A44" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <text x="429" y="32" font-size="13" fill="#1B2A44" text-anchor="end">market price ₹4,640</text>
+      </svg>
+      <p class="cap"><b>Value per share in three scenarios.</b> None reaches the market price. Read backwards, the price implies growth about two and a half times what the company achieved over the last five years.</p>
+    </div>
+  </article>
+
   <article class="project two">
     <div class="txt">
       <span class="kind">Academic project, 2026</span>
@@ -254,7 +285,7 @@ section{padding:110px 0 0}
   <div class="duo">
     <div class="panel">
       <div class="role">
-        <div class="top"><h3>Analytics Intern</h3><span class="when">Apr to Jun 2026</span></div>
+        <div class="top"><h3>AI Product Intern</h3><span class="when">Apr to Jun 2026</span></div>
         <div class="org">Aditya Birla Capital</div>
         <ul>
           <li>Designed and deployed an AI voice bot to qualify 6,750 cold app leads, after mapping 12 conversation stages and stress-testing it across 150+ scenarios.</li>
